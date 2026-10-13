@@ -1,49 +1,27 @@
 # OpenZilo Documentation
 
-Guides for using your OpenZilo ring and building with the Python SDK.
+[English](https://github.com/ziloai/OpenZilo/wiki/Home) | [简体中文](https://github.com/ziloai/OpenZilo/wiki/Home-zh-CN)
 
-[English](https://github.com/ziloai/OpenZilo/wiki) | [简体中文](https://github.com/ziloai/OpenZilo/wiki/Home-zh-CN)
+Firmware: **V2.001.0002.0000** · Protocol: **v4** · Python SDK: **0.5.0**
 
-## Getting Started
+Guides for using your ring and building with the OpenZilo SDK.
 
-Start with the [installation and quick start guide](https://github.com/ziloai/OpenZilo/blob/main/README.md#quick-start), then try the [examples](https://github.com/ziloai/OpenZilo/tree/main/examples) for scanning, device information, audio downloads, and IMU streaming.
+## Use Your Ring
 
-## Developer Guide
+- [First Use](https://github.com/ziloai/OpenZilo/wiki/First-Use): charge, connect, record, download, and try IMU data.
+- [Buttons and Modes](https://github.com/ziloai/OpenZilo/wiki/Buttons-and-Modes): recording, IMU, tap detection, and button events.
+- [LED Indicators](https://github.com/ziloai/OpenZilo/wiki/LED-Indicators): colors, timing, and what to do next.
+- [Firmware Updates](https://github.com/ziloai/OpenZilo/wiki/Firmware-Updates): availability, compatibility, updates, and recovery.
 
-The technical guides below are currently available in Simplified Chinese.
+## Build with OpenZilo
 
-| Guide | What you will find |
-| --- | --- |
-| [Python SDK](https://github.com/ziloai/OpenZilo/blob/main/docs/python-sdk.zh-CN.md) | Public APIs, parameters, examples, and command-line usage. |
-| [BLE Protocol](https://github.com/ziloai/OpenZilo/blob/main/docs/protocol.zh-CN.md) | BLE services, packet layouts, commands, and error codes. |
-| [Architecture and Data Flow](https://github.com/ziloai/OpenZilo/blob/main/docs/architecture.zh-CN.md) | BLE transport, audio transfer and decoding, and IMU events. |
+- [SDK installation and examples](https://github.com/ziloai/OpenZilo/blob/main/README.md#quick-start)
+- [Python SDK guide (简体中文)](https://github.com/ziloai/OpenZilo/blob/main/docs/python-sdk.zh-CN.md)
+- [BLE protocol (简体中文)](https://github.com/ziloai/OpenZilo/blob/main/docs/protocol.zh-CN.md)
+- [Architecture and data flow (简体中文)](https://github.com/ziloai/OpenZilo/blob/main/docs/architecture.zh-CN.md)
 
-## Firmware Compatibility
+## Compatibility and Support
 
-The existing technical guides document SDK **0.5.0**, protocol **v4**, and firmware **V2.000.0001.0015**. This identifies their documentation baseline, not the latest firmware release. Check your ring's firmware version before following firmware-specific instructions, especially those concerning operating modes and onboard gesture recognition.
+These guides target the firmware version listed above. Check the device version before following them. Hardware model names alone do not guarantee compatibility; an OTA release must list supported models and starting versions. The public SDK covers audio, IMU, tap detection, and button events; this checkout also provides an OTA update API and CLI (see [Firmware Updates](https://github.com/ziloai/OpenZilo/wiki/Firmware-Updates) for availability). There is no public PPG API.
 
-A compatibility table for the upcoming firmware is being prepared.
-
-## User Guide and Firmware Updates
-
-The following documentation is being prepared for the upcoming firmware:
-
-- First-use setup, buttons, and recording / IMU modes.
-- LED indicators, Bluetooth connections, charging, and low-battery behavior.
-- Recording storage and file management.
-- OTA update instructions, protocol, and recovery.
-
-## Troubleshooting and Support
-
-- [SDK troubleshooting (简体中文)](https://github.com/ziloai/OpenZilo/blob/main/docs/python-sdk.zh-CN.md#常见问题)
-- [Report an issue](https://github.com/ziloai/OpenZilo/issues)
-- [Report a security vulnerability privately](https://github.com/ziloai/OpenZilo/blob/main/SECURITY.md)
-
-When reporting an issue, include your hardware model, firmware and SDK versions, operating system, and steps to reproduce it. Remove device identifiers, private recordings, and credentials from public reports.
-
-## Project Links
-
-- [OpenZilo repository](https://github.com/ziloai/OpenZilo)
-- [OpenZilo website](https://openzilo.com)
-- [Coding agent setup](https://github.com/ziloai/OpenZilo/blob/main/docs/ai-tools.md)
-- [Documentation index for coding agents](https://github.com/ziloai/OpenZilo/blob/main/llms.txt)
+[Report a problem](https://github.com/ziloai/OpenZilo/issues) · [Private security reports](https://github.com/ziloai/OpenZilo/blob/main/SECURITY.md) · [OpenZilo website](https://openzilo.com)
